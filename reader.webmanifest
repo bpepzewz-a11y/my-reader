@@ -1,0 +1,11 @@
+{
+ "name":"图文查看器",
+ "short_name":"图文查看器",
+ "lang":"zh-CN",
+ "display":"standalone",
+ "start_url":"./index.html",
+ "scope":"./",
+ "theme_color":"#f8f9f6",
+ "background_color":"#f8f9f6",
+ "icons":[{"src":"icon.png","sizes":"512x512","type":"image/png"}]
+}
